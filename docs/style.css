@@ -1,0 +1,266 @@
+/* El último andén — EFE Web Reportaje */
+
+/* ─── Reset & base ─────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1A1A1A;
+  background: #fff;
+}
+
+/* ─── Layout ─────────────────────────────────────────── */
+.columna {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ─── Hero ───────────────────────────────────────────── */
+.hero {
+  position: relative;
+  width: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+.hero video {
+  width: 100%;
+  display: block;
+  max-height: 90vh;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(to top, rgba(0,0,0,.75) 0%, rgba(0,0,0,0) 60%);
+}
+
+.hero-kicker {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #fff;
+  border-left: 3px solid #003DA5;
+  padding-left: .5rem;
+  margin-bottom: .6rem;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(1.75rem, 6vw, 3rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: .5rem;
+}
+
+.hero-subtitulo {
+  font-family: Georgia, serif;
+  font-size: clamp(.85rem, 2.5vw, 1.1rem);
+  color: rgba(255,255,255,.85);
+  font-style: italic;
+  max-width: 600px;
+  line-height: 1.4;
+}
+
+/* ─── Cuerpo principal ───────────────────────────────── */
+main { padding-bottom: 4rem; }
+
+/* Data / dateline */
+.dateline {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: .8rem;
+  color: #555;
+  margin: 2rem 0 1rem;
+  letter-spacing: .02em;
+}
+
+/* Párrafos */
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.3rem;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  p { font-size: 1.125rem; line-height: 1.7; }
+  body { font-size: 1.125rem; }
+}
+
+/* ─── Foto ambiente ──────────────────────────────────── */
+.foto-ambiente {
+  width: 100%;
+  margin: 1.5rem 0 2rem;
+}
+
+.foto-ambiente img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.foto-ambiente figcaption {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: .75rem;
+  color: #666;
+  margin-top: .4rem;
+  line-height: 1.4;
+}
+
+/* ─── Divisor ────────────────────────────────────────── */
+.divisor {
+  border: none;
+  border-top: 1px solid #CCCCCC;
+  margin: 2.5rem 0;
+}
+
+/* ─── Perfiles ───────────────────────────────────────── */
+.perfil {
+  border-top: 3px solid #003DA5;
+  padding-top: 2rem;
+  margin-top: 2.5rem;
+}
+
+.perfil-cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+@media (min-width: 768px) {
+  .perfil-cabecera {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+}
+
+.perfil-foto {
+  flex: 0 0 auto;
+}
+
+.perfil-foto img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .perfil-foto img { width: 220px; }
+}
+
+.perfil-datos {
+  flex: 1;
+}
+
+.perfil-nombre {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: .6rem;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .perfil-nombre { font-size: 1.6rem; }
+}
+
+.perfil-meta {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: .8rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+.perfil-meta span {
+  display: block;
+}
+
+.perfil-meta strong {
+  color: #1A1A1A;
+}
+
+/* ─── Clips de vídeo ─────────────────────────────────── */
+.clip {
+  margin: 1.75rem 0;
+}
+
+.clip video {
+  width: 100%;
+  display: block;
+  background: #000;
+}
+
+.clip-caption {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: .75rem;
+  color: #666;
+  margin-top: .4rem;
+  line-height: 1.4;
+}
+
+/* ─── Citas destacadas ───────────────────────────────── */
+blockquote {
+  border-left: 3px solid #003DA5;
+  padding: .6rem 0 .6rem 1.2rem;
+  margin: 1.75rem 0;
+  color: #444;
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 768px) {
+  blockquote { font-size: 1.2rem; }
+}
+
+blockquote p { margin-bottom: 0; color: inherit; font-size: inherit; line-height: inherit; }
+
+/* ─── Transición narrativa ───────────────────────────── */
+.transicion {
+  border-top: 1px solid #CCCCCC;
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+  font-style: italic;
+  color: #444;
+}
+
+/* ─── Footer ─────────────────────────────────────────── */
+footer {
+  border-top: 1px solid #CCCCCC;
+  padding: 1.5rem 0 2rem;
+  margin-top: 3rem;
+}
+
+.footer-inner {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: .78rem;
+  color: #888;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-efe {
+  font-weight: 700;
+  color: #003DA5;
+  letter-spacing: .06em;
+}
